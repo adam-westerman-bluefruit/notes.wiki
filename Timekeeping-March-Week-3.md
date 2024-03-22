@@ -1,6 +1,6 @@
 # March week 3
 
-## Thursday 21
-
-- Impression XR multi-user impression sharing
-- read VR UX HIG from Apple
+- Impression XR multi-user impression management
+  - making impressions 
+- reading VR UX HIG from Apple
+- reading blog of former head of oculus about vision pro
