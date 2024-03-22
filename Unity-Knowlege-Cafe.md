@@ -7,7 +7,7 @@
 
 ## What I'm working on?
 
-- Object Network Serialisation,  
+- Object Network Serialisation,
 
 ## Things to check
 
