@@ -1,2 +1,2 @@
-Timekeeping\
-Current Goals
+[[Timekeeping]]\
+[[Current Goals]]
